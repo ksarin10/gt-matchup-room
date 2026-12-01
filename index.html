@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Georgia Tech Football Matchup Room</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,800;1,900&family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="./lineup-room.css">
+  <script src="./lineup-room.js" defer></script>
+</head>
+<body>
+  <header class="room-header">
+    <div class="identity"><img src="./gt-logo.png" alt=""> <span>Georgia Tech <b>/</b> Matchup Room</span></div>
+    <span>2026 regular season</span>
+  </header>
+  <main class="room">
+    <nav id="games" class="game-tabs" aria-label="2026 games"></nav>
+    <section class="game-intro" aria-labelledby="game-title">
+      <div><p id="game-meta"></p><h1 id="game-title">Georgia Tech Matchup Room</h1></div>
+      <label>Possession
+        <select id="possession">
+          <option value="gt">Georgia Tech offense</option>
+          <option id="opponent-possession" value="opponent">Opponent offense</option>
+        </select>
+      </label>
+    </section>
+    <nav class="room-views" aria-label="Matchup room views">
+      <button id="show-field" type="button" aria-controls="field-view" aria-pressed="true">Lineup & scouting</button>
+      <button id="show-explorer" type="button" aria-controls="explorer-view" aria-pressed="false">Player Matchup Explorer</button>
+    </nav>
+    <div id="field-view" class="room-layout">
+      <section class="lineup-board" aria-labelledby="explorerTitle">
+        <div class="board-bar"><h2 id="explorerTitle">Head-to-head lineup</h2><span id="lineup-status" role="status">Loading 2026 lineups</span></div>
+        <div class="field-overflow"><div id="field" class="lineup-field"></div></div>
+        <footer class="board-bar"><span id="field-caption">Players are arranged by position.</span><a id="lineup-source" hidden>Lineup source</a></footer>
+      </section>
+      <aside class="scouting-desk" aria-label="Scouting desk">
+        <p class="desk-kicker">Scouting desk</p>
+        <label for="group">Highlight a matchup group</label>
+        <select id="group">
+          <option value="all">All starters</option>
+          <option value="coverage">Receivers vs defensive backs</option>
+          <option value="run">Backfield vs linebackers</option>
+          <option value="trenches">Offensive line vs defensive front</option>
+          <option value="tight">Tight ends vs safeties and linebackers</option>
+        </select>
+        <section id="group-note" class="group-note" aria-label="What to watch" aria-live="polite"></section>
+        <div id="player-profile" aria-live="polite"></div>
+        <p class="sources"><a href="https://ramblinwreck.com/2026-football-game-notes-depth-charts">Georgia Tech game notes</a> · <a href="https://www.espn.com/college-football/team/roster/_/id/59">ESPN roster</a></p>
+      </aside>
+    </div>
+    <section id="explorer-view" class="lineup-board explorer-view" aria-labelledby="player-explorer-title" hidden>
+      <header class="explorer-header">
+        <h2 id="player-explorer-title">Player Matchup Explorer</h2>
+        <p id="explorer-scope"></p>
+        <div class="explorer-tools">
+          <label>Player name <input id="explorer-search" type="search" placeholder="Search both teams"></label>
+          <label>Team <select id="explorer-team"><option value="all">Both teams</option><option value="gt">Georgia Tech</option><option value="opponent">Opponent</option></select></label>
+          <label>Position group <select id="explorer-group">
+            <option value="all">All positions</option><option value="back">Quarterbacks & backs</option>
+            <option value="receiver">Wide receivers</option><option value="tight">Tight ends</option>
+            <option value="line">Offensive line</option><option value="front">Defensive front</option>
+            <option value="linebacker">Linebackers</option><option value="secondary">Defensive backs</option>
+          </select></label>
+        </div>
+      </header>
+      <div class="explorer-body">
+        <div class="explorer-results">
+          <p id="explorer-results-status" role="status"></p>
+          <ul id="explorer-players" aria-label="Available players"></ul>
+        </div>
+        <section class="explorer-comparison" aria-labelledby="comparison-title">
+          <h3 id="comparison-title">Compare players</h3>
+          <p>Choose two players to see their bios and stats side by side.</p>
+          <div id="explorer-comparison" class="comparison-profiles" aria-live="polite"></div>
+        </section>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

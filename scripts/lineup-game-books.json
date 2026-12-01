@@ -1,0 +1,951 @@
+{
+  "401858264": {
+    "source": "https://storage.googleapis.com/virginiatech-prod/2026/10/25/ggiWjj2pS15JAvjhtnjxSLpSEshffCktHt7Wbt6t.pdf",
+    "units": {
+      "gt": {
+        "offense": [
+          [
+            "15",
+            "Alberto Mendoza",
+            "QB"
+          ],
+          [
+            "1",
+            "Trelain Maddox",
+            "RB"
+          ],
+          [
+            "42",
+            "Spencer Mermans",
+            "TE"
+          ],
+          [
+            "4",
+            "Jordan Allen",
+            "WR"
+          ],
+          [
+            "7",
+            "Dalen Penson",
+            "WR"
+          ],
+          [
+            "8",
+            "Gavin Harris",
+            "TE"
+          ],
+          [
+            "79",
+            "Jordan Floyd",
+            "LT"
+          ],
+          [
+            "52",
+            "Kevin Peay Jr.",
+            "LG"
+          ],
+          [
+            "70",
+            "Jameson Riggs",
+            "C"
+          ],
+          [
+            "69",
+            "Joseph Ionata",
+            "RG"
+          ],
+          [
+            "72",
+            "Malachi Carney",
+            "RT"
+          ]
+        ],
+        "defense": [
+          [
+            "41",
+            "Taje McCoy",
+            "DE"
+          ],
+          [
+            "95",
+            "Tawfiq Thomas",
+            "DT"
+          ],
+          [
+            "99",
+            "Vincent Carroll-Jackson",
+            "DT"
+          ],
+          [
+            "11",
+            "Brayden Manley",
+            "DE"
+          ],
+          [
+            "1",
+            "Cayman Spaulding",
+            "LB"
+          ],
+          [
+            "2",
+            "E.J. Lightsey",
+            "LB"
+          ],
+          [
+            "6",
+            "Kelvin Hill",
+            "NIC"
+          ],
+          [
+            "13",
+            "Savion Riley",
+            "S"
+          ],
+          [
+            "27",
+            "Tae Harris",
+            "S"
+          ],
+          [
+            "3",
+            "Jaylen Mbakwe",
+            "CB"
+          ],
+          [
+            "5",
+            "Zachary Tobe",
+            "CB"
+          ]
+        ]
+      },
+      "opponent": {
+        "offense": [
+          [
+            "17",
+            "Ethan Grunkemeyer",
+            "QB"
+          ],
+          [
+            "16",
+            "Jeffrey Overton Jr.",
+            "RB"
+          ],
+          [
+            "11",
+            "Davion Brown",
+            "WR"
+          ],
+          [
+            "3",
+            "Que'Sean Brown",
+            "WR"
+          ],
+          [
+            "0",
+            "Ayden Greene",
+            "WR"
+          ],
+          [
+            "85",
+            "Luke Reynolds",
+            "TE"
+          ],
+          [
+            "56",
+            "Layth Ghannam",
+            "LT"
+          ],
+          [
+            "54",
+            "Michael Troutman III",
+            "LG"
+          ],
+          [
+            "62",
+            "Kyle Altuner",
+            "C"
+          ],
+          [
+            "71",
+            "Gavin Crawford",
+            "RG"
+          ],
+          [
+            "76",
+            "Aidan Lynch",
+            "RT"
+          ]
+        ],
+        "defense": [
+          [
+            "42",
+            "Aycen Stevens",
+            "DE"
+          ],
+          [
+            "13",
+            "Kemari Copeland",
+            "DT"
+          ],
+          [
+            "94",
+            "Elhadj Fall",
+            "DT"
+          ],
+          [
+            "34",
+            "Cortez Harris",
+            "DE"
+          ],
+          [
+            "16",
+            "Noah Chambers",
+            "LB"
+          ],
+          [
+            "3",
+            "Kaleb Spencer",
+            "LB"
+          ],
+          [
+            "33",
+            "Keon Wylie",
+            "LB"
+          ],
+          [
+            "2",
+            "Jaquez White",
+            "CB"
+          ],
+          [
+            "23",
+            "Thomas Williams",
+            "CB"
+          ],
+          [
+            "0",
+            "Quentin Reddish",
+            "S"
+          ],
+          [
+            "1",
+            "Tyson Flowers",
+            "S"
+          ]
+        ]
+      }
+    }
+  },
+  "401856760": {
+    "projection": true,
+    "source": "https://ramblinwreck.com/2026-football-game-notes-depth-charts",
+    "units": {
+      "gt": {
+        "offense": [
+          [
+            "77",
+            "Josh Petty",
+            "LT"
+          ],
+          [
+            "66",
+            "Will Reed",
+            "LG"
+          ],
+          [
+            "70",
+            "Jameson Riggs",
+            "C"
+          ],
+          [
+            "69",
+            "Joseph Ionata",
+            "RG"
+          ],
+          [
+            "72",
+            "Malachi Carney",
+            "RT"
+          ],
+          [
+            "17",
+            "Chris Corbo",
+            "TE"
+          ],
+          [
+            "4",
+            "Jordan Allen",
+            "WR"
+          ],
+          [
+            "13",
+            "Isaiah Fuhrmann",
+            "WR"
+          ],
+          [
+            "7",
+            "Dalen Penson",
+            "WR"
+          ],
+          [
+            "15",
+            "Alberto Mendoza",
+            "QB"
+          ],
+          [
+            "22",
+            "Justice Haynes",
+            "RB"
+          ]
+        ],
+        "defense": [
+          [
+            "41",
+            "Taje McCoy",
+            "DE"
+          ],
+          [
+            "95",
+            "Tawfiq Thomas",
+            "DT"
+          ],
+          [
+            "99",
+            "Vincent Carroll-Jackson",
+            "DT"
+          ],
+          [
+            "10",
+            "Jordan Walker",
+            "DE"
+          ],
+          [
+            "2",
+            "E.J. Lightsey",
+            "LB"
+          ],
+          [
+            "1",
+            "Cayman Spaulding",
+            "LB"
+          ],
+          [
+            "6",
+            "Kelvin Hill",
+            "NB"
+          ],
+          [
+            "13",
+            "Savion Riley",
+            "S"
+          ],
+          [
+            "27",
+            "Tae Harris",
+            "S"
+          ],
+          [
+            "4",
+            "Daiquan White",
+            "CB"
+          ],
+          [
+            "3",
+            "Jaylen Mbakwe",
+            "CB"
+          ]
+        ]
+      },
+      "opponent": {
+        "offense": [
+          [
+            "6",
+            "Isiah Canion",
+            "WR"
+          ],
+          [
+            "16",
+            "London Humphreys",
+            "WR"
+          ],
+          [
+            "0",
+            "Sacovie White-Helton",
+            "WR"
+          ],
+          [
+            "71",
+            "Earnest Greene III",
+            "LT"
+          ],
+          [
+            "63",
+            "Dontrell Glover",
+            "LG"
+          ],
+          [
+            "74",
+            "Drew Bobo",
+            "C"
+          ],
+          [
+            "55",
+            "Zykie Helton",
+            "RG"
+          ],
+          [
+            "73",
+            "Juan Gaston Jr.",
+            "RT"
+          ],
+          [
+            "7",
+            "Lawson Luckie",
+            "TE"
+          ],
+          [
+            "14",
+            "Gunner Stockton",
+            "QB"
+          ],
+          [
+            "3",
+            "Nate Frazier",
+            "RB"
+          ]
+        ],
+        "defense": [
+          [
+            "0",
+            "Gabe Harris Jr.",
+            "DL"
+          ],
+          [
+            "90",
+            "Elijah Griffin",
+            "DL"
+          ],
+          [
+            "44",
+            "Jordan Hall",
+            "DL"
+          ],
+          [
+            "3",
+            "Quintavius Johnson",
+            "OLB"
+          ],
+          [
+            "9",
+            "Chris Cole",
+            "ILB"
+          ],
+          [
+            "5",
+            "Raylen Wilson",
+            "ILB"
+          ],
+          [
+            "1",
+            "Ellis Robinson IV",
+            "CB"
+          ],
+          [
+            "8",
+            "Demello Jones",
+            "CB"
+          ],
+          [
+            "4",
+            "KJ Bolden",
+            "FS"
+          ],
+          [
+            "31",
+            "Kyron Jones",
+            "SS"
+          ],
+          [
+            "7",
+            "Khalil Barnes",
+            "STAR"
+          ]
+        ]
+      }
+    }
+  },
+  "401858240": {
+    "source": "https://storage.googleapis.com/stanford-prod/2026/09/27/MUNMxLSUyqlOke1fL1ef0KzSoZ6AyvuH9lW13CnU.pdf",
+    "units": {
+      "gt": {
+        "offense": [
+          [
+            "3",
+            "Smith, Rahkeem",
+            "WR"
+          ],
+          [
+            "4",
+            "Allen, Jordan",
+            "WR"
+          ],
+          [
+            "7",
+            "Penson, Dalen",
+            "WR"
+          ],
+          [
+            "15",
+            "Mendoza, Alberto",
+            "QB"
+          ],
+          [
+            "17",
+            "Corbo, Chris",
+            "TE"
+          ],
+          [
+            "22",
+            "Haynes, Justice",
+            "RB"
+          ],
+          [
+            "52",
+            "Peay Jr, Kevin",
+            "OL"
+          ],
+          [
+            "66",
+            "Reed, Will",
+            "OL"
+          ],
+          [
+            "71",
+            "Samuel, Markell",
+            "OL"
+          ],
+          [
+            "72",
+            "Carney, Malachi",
+            "OL"
+          ],
+          [
+            "79",
+            "Floyd, Jordan",
+            "OL"
+          ]
+        ],
+        "defense": [
+          [
+            "0",
+            "Jordan IV, Melvin",
+            "LB"
+          ],
+          [
+            "1",
+            "Spaulding, Cayman",
+            "LB"
+          ],
+          [
+            "2",
+            "Lightsey, E.J.",
+            "LB"
+          ],
+          [
+            "4",
+            "White, Daiquan",
+            "DB"
+          ],
+          [
+            "5",
+            "Tobe, Zachary",
+            "DB"
+          ],
+          [
+            "6",
+            "Hill, Kelvin",
+            "DB"
+          ],
+          [
+            "24",
+            "Carter, Noah",
+            "DE"
+          ],
+          [
+            "27",
+            "Harris, Tae",
+            "DB"
+          ],
+          [
+            "41",
+            "McCoy, Taje",
+            "DE"
+          ],
+          [
+            "95",
+            "Thomas, Tawfiq",
+            "DL"
+          ],
+          [
+            "99",
+            "Carroll-Jackson, Vincent",
+            "DT"
+          ]
+        ]
+      },
+      "opponent": {
+        "offense": [
+          [
+            "4",
+            "Onovughe, Jordan",
+            "WR"
+          ],
+          [
+            "8",
+            "Warren, Davis",
+            "QB"
+          ],
+          [
+            "20",
+            "Ford, Micah",
+            "RB"
+          ],
+          [
+            "23",
+            "Brown, Nico",
+            "WR"
+          ],
+          [
+            "51",
+            "Brown, Ziron",
+            "OL"
+          ],
+          [
+            "55",
+            "Pale, Simione",
+            "OL"
+          ],
+          [
+            "62",
+            "Williams, Josh",
+            "OL"
+          ],
+          [
+            "66",
+            "Prongos, Niki",
+            "OL"
+          ],
+          [
+            "74",
+            "Anderson, Fisher",
+            "OL"
+          ],
+          [
+            "84",
+            "Holt, Chico",
+            "TE"
+          ],
+          [
+            "88",
+            "Blackburn, Benji",
+            "TE"
+          ]
+        ],
+        "defense": [
+          [
+            "0",
+            "Galvan, Jahsiah",
+            "LB"
+          ],
+          [
+            "4",
+            "Bryant, Leroy",
+            "CB"
+          ],
+          [
+            "5",
+            "Green, Jay",
+            "CB"
+          ],
+          [
+            "6",
+            "Davis, Darrius",
+            "S"
+          ],
+          [
+            "9",
+            "Nicholson, Brandon",
+            "CB"
+          ],
+          [
+            "35",
+            "Rose, Matt",
+            "LB"
+          ],
+          [
+            "39",
+            "Eckhardt, Charlie",
+            "S"
+          ],
+          [
+            "44",
+            "Cooper, Ernest",
+            "LB"
+          ],
+          [
+            "45",
+            "Staples, Omar",
+            "LB"
+          ],
+          [
+            "75",
+            "Marceau-Olayinka, Braden",
+            "DL"
+          ],
+          [
+            "97",
+            "Rowell, Zach",
+            "DL"
+          ]
+        ]
+      }
+    }
+  },
+  "401858297": {
+    "source": "https://data.clemsontigers.com/pdf/football/2026-27/BoxScores/CU261114.pdf",
+    "units": {
+      "gt": {
+        "offense": [
+          [
+            "1",
+            "Maddox, Trelain",
+            "RB"
+          ],
+          [
+            "4",
+            "Allen, Jordan",
+            "WR"
+          ],
+          [
+            "7",
+            "Penson, Dalen",
+            "WR"
+          ],
+          [
+            "13",
+            "Fuhrmann, Isaiah",
+            "WR"
+          ],
+          [
+            "15",
+            "Mendoza, Alberto",
+            "QB"
+          ],
+          [
+            "17",
+            "Corbo, Chris",
+            "TE"
+          ],
+          [
+            "66",
+            "Reed, Will",
+            "OL"
+          ],
+          [
+            "69",
+            "Ionata, Joseph",
+            "OL"
+          ],
+          [
+            "70",
+            "Riggs, Jameson",
+            "OL"
+          ],
+          [
+            "72",
+            "Carney, Malachi",
+            "OL"
+          ],
+          [
+            "79",
+            "Floyd, Jordan",
+            "OL"
+          ]
+        ],
+        "defense": [
+          [
+            "1",
+            "Spaulding, Cayman",
+            "LB"
+          ],
+          [
+            "2",
+            "Lightsey, E.J.",
+            "LB"
+          ],
+          [
+            "3",
+            "Mbakwe, Jaylen",
+            "CB"
+          ],
+          [
+            "5",
+            "Tobe, Zachary",
+            "DB"
+          ],
+          [
+            "10",
+            "Walker, Jordan",
+            "DL"
+          ],
+          [
+            "14",
+            "Duclona, Jonas",
+            "CB"
+          ],
+          [
+            "18",
+            "Jones, Kealan",
+            "DB"
+          ],
+          [
+            "27",
+            "Harris, Tae",
+            "DB"
+          ],
+          [
+            "41",
+            "McCoy, Taje",
+            "DE"
+          ],
+          [
+            "95",
+            "Thomas, Tawfiq",
+            "DL"
+          ],
+          [
+            "99",
+            "Carroll-Jackson, Vincent",
+            "DT"
+          ]
+        ]
+      },
+      "opponent": {
+        "offense": [
+          [
+            "1",
+            "Moore, T.J.",
+            "WR"
+          ],
+          [
+            "2",
+            "Reynolds, Tait",
+            "QB"
+          ],
+          [
+            "10",
+            "Preston, Juju",
+            "WR"
+          ],
+          [
+            "11",
+            "Patt-Henry, Olsen",
+            "TE"
+          ],
+          [
+            "12",
+            "Wesco Jr., Bryant",
+            "WR"
+          ],
+          [
+            "21",
+            "Green, Jarvis",
+            "RB"
+          ],
+          [
+            "50",
+            "Sadler, Collin",
+            "OL"
+          ],
+          [
+            "51",
+            "Blanchard, Gavin",
+            "OL"
+          ],
+          [
+            "63",
+            "Ware, Easton",
+            "OL"
+          ],
+          [
+            "64",
+            "Wise, Grant",
+            "OL"
+          ],
+          [
+            "74",
+            "Jacobs, Brayden",
+            "OL"
+          ]
+        ],
+        "defense": [
+          [
+            "2",
+            "Hampton, Ashton",
+            "CB"
+          ],
+          [
+            "3",
+            "Washington II, Elliot",
+            "CB"
+          ],
+          [
+            "5",
+            "Hanafin, Ronan",
+            "S"
+          ],
+          [
+            "6",
+            "Carter III, Jerome",
+            "S"
+          ],
+          [
+            "7",
+            "Alexander, Jeremiah",
+            "LB"
+          ],
+          [
+            "13",
+            "Heldt, Will",
+            "DE"
+          ],
+          [
+            "15",
+            "Lawson, Jahiem",
+            "DE"
+          ],
+          [
+            "22",
+            "Myrick, Corey",
+            "S"
+          ],
+          [
+            "47",
+            "Brown, Sammy",
+            "LB"
+          ],
+          [
+            "49",
+            "Mayo, Darien",
+            "DE"
+          ],
+          [
+            "95",
+            "Adams, Amare",
+            "DT"
+          ]
+        ]
+      }
+    }
+  }
+}
